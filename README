@@ -1,0 +1,35 @@
+This java code reads the integers from the input file given 'A1input.txt' into an array
+and uses an menu-driven interface to allow user to perform multiple operations.
+
+The program performs the following:
+1. Reads data from the file
+    reads integers from 'A1input.txt' and stores them into an array with a max capacity of 150 elements.
+2. Displays menu and prompt user to enter a choice
+    1. Displays all the elements of the array with its index
+    2. Search for a number
+        1. prompts the user to enter an integer and checks if the number exists in the array.
+            1. if found, the index is returned
+            2. if not found, negative on is returned
+    3. Modify a number by index
+        1. prompts the user to enter an index of the number to modify and enter a new value
+        2. the program then displays the old and new value
+    4. Add a number
+        1. prompts the user to enter an integer
+            1. the programs adds the number to the end of the array
+            2. the size of the array is increased
+    5. Delete a number by index
+        1. prompts the user to enter an integer for a index of the number they would like to delete.
+            1. the element is deleted
+            2. all the remaining elements are shifted left and the size of the arrat is decreased.
+    6. Try and catch blocks are implemented to handle: Invalid index input, array index out of bounds, and  file not found errors. This ensures that the program does not crash and that appropriate error messages are displayed to the user. 
+        1. For example, I will set the maximum capacity of the array to 100 and attempt to add another number after the array is full.
+
+    //includes screenshots
+    https://docs.google.com/document/d/1hpTJ5G1rarRAat6i2Z9eJi2ksyTQ9QZSJ5XmnlvAChs/edit?usp=sharing
+
+
+
+
+
+
+
